@@ -37,12 +37,10 @@
 
 <br clear="right">
 
-| | |
-| --- | --- |
-| **平台** | Android 8.0 及以上（minSdk 26 / targetSdk 35） |
-| **技术栈** | Kotlin · Jetpack Compose · Material 3 · Room · Coil · OkHttp |
-| **当前版本** | [v0.15.66](https://github.com/lin321aisun320/zhijian/releases/latest) |
-| **安装包** | 单个 APK，约 38 MB |
+- **平台**：Android 8.0 及以上（minSdk 26 / targetSdk 35）
+- **技术栈**：Kotlin · Jetpack Compose · Material 3 · Room · Coil · OkHttp
+- **当前版本**：[v0.15.66](https://github.com/lin321aisun320/zhijian/releases/latest)
+- **安装包**：单个 APK，约 38 MB
 
 ## 为什么是纸间
 
