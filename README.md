@@ -11,7 +11,7 @@
 [![下载](https://img.shields.io/github/downloads/lin321aisun320/zhijian/total?style=flat-square&label=下载)](https://github.com/lin321aisun320/zhijian/releases)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3ddc84?style=flat-square&logo=android&logoColor=white)](#下载安装)
 [![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7f52ff?style=flat-square&logo=kotlin&logoColor=white)](#技术栈)
-[![更新日志](https://img.shields.io/badge/更新日志-93%20个版本-d98a9e?style=flat-square)](#更新与发布)
+[![更新日志](https://img.shields.io/badge/更新日志-94%20个版本-d98a9e?style=flat-square)](#更新与发布)
 
 <br>
 
@@ -39,7 +39,7 @@
 
 - **平台**：Android 8.0 及以上（minSdk 26 / targetSdk 35）
 - **技术栈**：Kotlin · Jetpack Compose · Material 3 · Room · Coil · OkHttp
-- **当前版本**：[v0.15.78](https://github.com/lin321aisun320/zhijian/releases/latest)
+- **当前版本**：[v0.15.79](https://github.com/lin321aisun320/zhijian/releases/latest)
 - **安装包**：单个 APK，约 38 MB
 
 ## 为什么是纸间
@@ -168,7 +168,7 @@ MOBI、AZW3、CBR 暂不支持，请先转换为 EPUB 或 CBZ。
 
 - 本仓库发布 Android 安装包与自动更新清单 `update.json`（见每个 Release 的附件）。
 - 应用内「设置 → 关于与更新日志 → 检查更新」会读取最新 Release 的 `update.json`，下载完成后调起安装。
-- 应用内更新日志收录 0.15 系列全部 93 个版本（0.15.0–0.15.78）；每个版本的改动也附在对应的 GitHub Release 页。
+- 应用内更新日志收录 0.15 系列全部 94 个版本（0.15.0–0.15.79）；每个版本的改动也附在对应的 GitHub Release 页。
 - 卸载前请先在「设置 → 阅读行为 → 数据 → 导出备份」导出备份。
 
 ## 技术栈
