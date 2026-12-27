@@ -39,7 +39,7 @@
 
 - **平台**：Android 8.0 及以上（minSdk 26 / targetSdk 35）
 - **技术栈**：Kotlin · Jetpack Compose · Material 3 · Room · Coil · OkHttp
-- **当前版本**：[v0.15.89](https://github.com/lin321aisun320/zhijian/releases/latest)
+- **当前版本**：[v0.15.90](https://github.com/lin321aisun320/zhijian/releases/latest)
 - **安装包**：单个 APK，约 38 MB
 
 ## 为什么是纸间
@@ -168,7 +168,7 @@ MOBI、AZW3、CBR 暂不支持，请先转换为 EPUB 或 CBZ。
 
 - 本仓库发布 Android 安装包与自动更新清单 `update.json`（见每个 Release 的附件）。
 - 应用内「设置 → 关于与更新日志 → 检查更新」会读取最新 Release 的 `update.json`，下载完成后调起安装。
-- 应用内更新日志收录 0.15 系列全部 104 个版本（0.15.0–0.15.89）；每个版本的改动也附在对应的 GitHub Release 页。
+- 应用内更新日志收录 104 个版本（0.2.0–0.15.90，含 0.15 全系列）；每个版本的改动也附在对应的 GitHub Release 页。
 - 卸载前请先在「设置 → 阅读行为 → 数据 → 导出备份」导出备份。
 
 ## 技术栈
