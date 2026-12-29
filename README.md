@@ -7,17 +7,17 @@
 
 <br>
 
-[![最新版本](https://img.shields.io/github/v/release/lin321aisun320/zhijian?style=flat-square&label=最新版本&color=d98a9e)](https://github.com/lin321aisun320/zhijian/releases/latest)
-[![下载](https://img.shields.io/github/downloads/lin321aisun320/zhijian/total?style=flat-square&label=下载)](https://github.com/lin321aisun320/zhijian/releases)
+[![最新版本](https://img.shields.io/github/v/release/linsunai/zhijian?style=flat-square&label=最新版本&color=d98a9e)](https://github.com/linsunai/zhijian/releases/latest)
+[![下载](https://img.shields.io/github/downloads/linsunai/zhijian/total?style=flat-square&label=下载)](https://github.com/linsunai/zhijian/releases)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3ddc84?style=flat-square&logo=android&logoColor=white)](#下载安装)
 [![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7f52ff?style=flat-square&logo=kotlin&logoColor=white)](#技术栈)
-[![更新日志](https://img.shields.io/badge/更新日志-107%20个版本-d98a9e?style=flat-square)](#更新与发布)
+[![更新日志](https://img.shields.io/badge/更新日志-108%20个版本-d98a9e?style=flat-square)](#更新与发布)
 
 <br>
 
-[![下载最新版本](https://img.shields.io/badge/下载-最新版本%20APK-d98a9e?style=for-the-badge&logo=android&logoColor=white)](https://github.com/lin321aisun320/zhijian/releases/latest)
-[![更新日志](https://img.shields.io/badge/更新日志-全部版本-5b5560?style=for-the-badge)](https://github.com/lin321aisun320/zhijian/releases)
-[![问题反馈](https://img.shields.io/badge/问题反馈-Issues-6b7280?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lin321aisun320/zhijian/issues)
+[![下载最新版本](https://img.shields.io/badge/下载-最新版本%20APK-d98a9e?style=for-the-badge&logo=android&logoColor=white)](https://github.com/linsunai/zhijian/releases/latest)
+[![更新日志](https://img.shields.io/badge/更新日志-全部版本-5b5560?style=for-the-badge)](https://github.com/linsunai/zhijian/releases)
+[![问题反馈](https://img.shields.io/badge/问题反馈-Issues-6b7280?style=for-the-badge&logo=github&logoColor=white)](https://github.com/linsunai/zhijian/issues)
 
 <br>
 
@@ -39,7 +39,7 @@
 
 - **平台**：Android 8.0 及以上（minSdk 26 / targetSdk 35）
 - **技术栈**：Kotlin · Jetpack Compose · Material 3 · Room · Coil · OkHttp
-- **当前版本**：[v0.15.93](https://github.com/lin321aisun320/zhijian/releases/latest)
+- **当前版本**：[v0.15.94](https://github.com/linsunai/zhijian/releases/latest)
 - **安装包**：单个 APK，约 38 MB
 
 ## 为什么是纸间
@@ -160,7 +160,7 @@ MOBI、AZW3、CBR 暂不支持，请先转换为 EPUB 或 CBZ。
 
 ## 下载安装
 
-1. 在 [Releases](https://github.com/lin321aisun320/zhijian/releases/latest) 下载最新的 `zhijian-<版本>.apk`。
+1. 在 [Releases](https://github.com/linsunai/zhijian/releases/latest) 下载最新的 `zhijian-<版本>.apk`。
 2. 安装到 Android 8.0 及以上设备；首次安装需在系统设置里允许安装未知来源应用。
 3. 首次启动后，点书架右上角的导入按钮选择书籍，或从文件管理器里用「打开方式」选择纸间。
 
@@ -168,7 +168,7 @@ MOBI、AZW3、CBR 暂不支持，请先转换为 EPUB 或 CBZ。
 
 - 本仓库发布 Android 安装包与自动更新清单 `update.json`（见每个 Release 的附件）。
 - 应用内「设置 → 关于与更新日志 → 检查更新」会读取最新 Release 的 `update.json`，下载完成后调起安装。
-- 应用内更新日志收录 107 个版本（0.2.0–0.15.93，含 0.15 全系列）；每个版本的改动也附在对应的 GitHub Release 页。
+- 应用内更新日志收录 108 个版本（0.2.0–0.15.94，含 0.15 全系列）；每个版本的改动也附在对应的 GitHub Release 页。
 - 卸载前请先在「设置 → 阅读行为 → 数据 → 导出备份」导出备份。
 
 ## 技术栈
@@ -219,7 +219,7 @@ flowchart LR
 
 <sub>纸间 · 把书留在自己的设备里</sub>
 
-<a href="https://github.com/lin321aisun320/zhijian/releases/latest">下载最新版本</a> · <a href="https://github.com/lin321aisun320/zhijian/releases">全部版本</a> · <a href="https://github.com/lin321aisun320/zhijian/issues">问题反馈</a>
+<a href="https://github.com/linsunai/zhijian/releases/latest">下载最新版本</a> · <a href="https://github.com/linsunai/zhijian/releases">全部版本</a> · <a href="https://github.com/linsunai/zhijian/issues">问题反馈</a>
 
 如果「纸间」对你有帮助，欢迎在仓库点一个 Star。
 
