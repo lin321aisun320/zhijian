@@ -11,7 +11,7 @@
 [![下载](https://img.shields.io/github/downloads/linsunai/zhijian/total?style=flat-square&label=下载)](https://github.com/linsunai/zhijian/releases)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3ddc84?style=flat-square&logo=android&logoColor=white)](#下载安装)
 [![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7f52ff?style=flat-square&logo=kotlin&logoColor=white)](#技术栈)
-[![更新日志](https://img.shields.io/badge/更新日志-131%20个版本-d98a9e?style=flat-square)](#更新与发布)
+[![更新日志](https://img.shields.io/badge/更新日志-132%20个版本-d98a9e?style=flat-square)](#更新与发布)
 
 <br>
 
@@ -21,7 +21,7 @@
 
 <br>
 
-[关于纸间](#关于纸间) · [为什么是纸间](#为什么是纸间) · [界面一览](#界面一览) · [功能](#功能) · [支持格式](#支持格式) · [下载安装](#下载安装) · [技术栈](#技术栈) · [致谢](#致谢)
+[关于纸间](#关于纸间) · [为什么是纸间](#为什么是纸间) · [界面一览](#界面一览) · [功能](#功能) · [支持格式](#支持格式) · [下载安装](#下载安装) · [技术栈](#技术栈) · [未来计划](#未来计划) · [致谢](#致谢)
 
 </div>
 
@@ -39,7 +39,7 @@
 
 - **平台**：Android 8.0 及以上（minSdk 26 / targetSdk 35）
 - **技术栈**：Kotlin · Jetpack Compose · Material 3 · Room · Coil · OkHttp
-- **当前版本**：[v0.16.15](https://github.com/linsunai/zhijian/releases/latest)
+- **当前版本**：[v0.16.16](https://github.com/linsunai/zhijian/releases/latest)
 - **安装包**：单个 APK，约 38 MB
 
 ## 为什么是纸间
@@ -168,7 +168,7 @@ MOBI、AZW3、CBR 暂不支持，请先转换为 EPUB 或 CBZ。
 
 - 本仓库发布 Android 安装包与自动更新清单 `update.json`（见每个 Release 的附件）。
 - 应用内「设置 → 关于与更新日志 → 检查更新」会读取最新 Release 的 `update.json`，下载完成后调起安装。
-- 应用内更新日志收录 131 个版本（0.2.0–0.16.15，含 0.15 全系列）；每个版本的改动也附在对应的 GitHub Release 页。
+- 应用内更新日志收录 132 个版本（0.2.0–0.16.16，含 0.15 全系列）；每个版本的改动也附在对应的 GitHub Release 页。
 - 卸载前请先在「设置 → 阅读行为 → 数据 → 导出备份」导出备份。
 
 ## 技术栈
@@ -193,6 +193,21 @@ flowchart LR
     F --> H["双页跨页 / 缩放 / 亮度自适应"]
     C <--> I["WebDAV 备份 · 进度同步 · 云端书库"]
 ```
+
+## 未来计划
+
+> 下面这些方向来自星标阅读类应用的功能与更新日志调研（详见 `docs/align/STARRED-READERS.md`），会在后续版本里陆续挑选合适的实现。
+
+- **减少动态效果联动**：接入系统「移除动画」开关，与现有 E-Ink 静态退化统一。
+- **标记与批注**：我的标记高亮按颜色筛选、批量改色、批注 JSON 导入导出。
+- **书架**：多选「移动到书堆」、系列分组编辑；书架排序支持多字段优先级。
+- **阅读器**：正文搜索改底部面板、进度条章节刻度、标记定位后章节短暂高亮、翻页动画（卷曲 / 卡片）可选项。
+- **漫画**：翻页灵敏度档位、图像插值算法选项、E-Ink 全量静态化。
+- **朗读 / 听书**：本地离线 TTS、逐句时间轴、多提供商配置。
+- **个性化**：自定义 TTF 字体、实时繁简转换。
+- **统计与诊断**：阅读报告与桌面小组件、网络回退链、错误诊断日志导出。
+- **适配**：平板与横屏专项（详情页长简介、侧栏与手势冲突）。
+- **小项**：页码 / 总页数角标、书内图片查看器快捷键。
 
 ## 项目现状与限制
 
